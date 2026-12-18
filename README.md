@@ -16,3 +16,7 @@ Easy way in Swift
 * ARC
 
 Swift 5.3
+
+## SwiftPM / SPM
+
+从 `https://github.com/brandy2015/XYZLeftBarKit.git` 选择 `spm-ios18` 分支，链接 `XYZLeftBarKit` 并 `import XYZLeftBarKit`。iOS/iPadOS 18+、Swift 6。详见 [SPM_SUPPORT.md](SPM_SUPPORT.md)。
